@@ -1,5 +1,7 @@
 ![栖忆 dsh-qiyi 封面](assets/banner.png)
 
+> 🎬 **B站视频介绍**：[栖忆 dsh-qiyi：给 AI 的本地长期记忆插件](https://www.bilibili.com/video/BV1Av1ZzeE7e)
+
 # 栖忆 · 小薇的记忆与性格（dsh-qiyi）
 
 ![version](https://img.shields.io/badge/version-1.0.0-7c6cf0)
