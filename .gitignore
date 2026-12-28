@@ -1,0 +1,7 @@
+node_modules/
+*.db
+*.db-wal
+*.db-shm
+档案/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,47 @@
+{
+  "name": "dsh-qiyi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "栖忆：四层记忆与 8 维人格，让 Harness 记得住你、也慢慢长出自己的性格。",
+  "author": "星萌Y小郭酱",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=22",
+    "dsh": ">=0.2.1-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "store.js",
+    "archive.js",
+    "voice.js",
+    "client.js",
+    "body.js",
+    "assets",
+    "cordis.patch.yml",
+    "docs",
+    "locale/*.json",
+    "icon.svg"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "slots"
+      ],
+      "external": [
+        "react"
+      ]
+    }
+  }
+}
